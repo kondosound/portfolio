@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio | Interactive Sound</title>
+  <meta name="description" content="ジェスチャー操作によるインタラクティブ音響作品を中心としたポートフォリオサイト" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg-orb orb1"></div>
+  <div class="bg-orb orb2"></div>
+
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="#top" class="logo">Portfolio</a>
+      <nav class="nav">
+        <a href="#about">About</a>
+        <a href="#profile">profile</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+  <div class="container hero-grid">
+    <div class="hero-text">
+      <p class="eyebrow">Sound Programmer Portfolio</p>
+      <h1>Maxを用いたインタラクティブ音響設計</h1>
+
+    </div>
+  </div>
+
+  <div class="hero-video-wrap">
+    <video controls class="hero-media">
+      <source src="video.mp4" type="video/mp4">
+    </video>
+  <img src="image.png" class="hero-media">
+   </div>
+
+</section>
+
+<section class="work-info">
+
+  <h3>作品情報</h3>
+
+  <ul>
+    <li><strong>制作区分：</strong>個人制作</li>
+    <li><strong>制作時期：</strong>2025年（卒業制作）</li>
+    <li><strong>使用ソフト：</strong>Max / GECO 
+  </ul>
+
+</section>
+
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-head">
+          <h2>作品制作と研究について</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="panel">
+            <h3>概要</h3>
+            <p>
+              音楽学科・情報音楽コースのサウンドデザインゼミにて、音響処理ソフトのMAXを使用して4ch音響作品を制作。
+              右手の上下移動で音量、左手の上下移動でリバーブ量、左手の水平方向の移動で音像定位を変化させることができる。実際にはオーケストラ曲を用い、指揮者のように音を操作する体験を目指して制作した。
+            </p>
+          </div>
+          <div class="panel">
+            <h3>研究テーマ</h3>
+            <p>
+              体験型芸術における相互作用性をテーマに、直感的なジェスチャーと聴覚的変化の関係を設計。
+              参加者が変化を認知できることを、相互作用性成立の重要な条件として考察した。
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+<section class="gallery">
+  <div class="col">
+
+    <figure class="gallery-item">
+      <img src="hullow.png">
+      <figcaption>システムフロー図</figcaption>
+    </figure>
+
+    <figure class="gallery-item">
+      <img src="tenji.png">
+      <figcaption>展示イメージ</figcaption>
+    </figure>
+
+  </div>
+
+  <div class="col">
+
+    <figure class="gallery-item">
+      <img src="leap.png">
+      <figcaption>Leap Motion Controller</figcaption>
+    </figure>
+
+    <figure class="gallery-item">
+      <img src="dbap.png">
+      <figcaption>引用したDBAPパッチ 松浦和也,“簡単なマルチチャンネルパンナー、DBAPの実装,”https://
+matsuuratomoya.com/blog/2016-06-17/dbap-implementation </figcaption>
+    </figure>
+
+  </div>
+</section>
+
+ <section class="section" id="profile">
+
+  <div class="container">
+
+    <h2 class="section-title">プロフィール</h2>
+
+    <div class="profile-card">
+      <p class="profile-name">近藤愛莉</p>
+      <p>
+        2026年3月日本大学芸術学部音楽学科・情報音楽コース卒業。幼少期から大学までピアノ・ヴァイオリンを習い、音楽に親しむ。
+
+      大学では、音楽理論・作曲・MIX・音響処理・プログラミングを学習。
+      
+        在学中は独学で動画編集や3Dモーション制作に取り組む。
+      
+        卒業論文では、MAXを用いて、手の動きををセンサーで読み取り音量・残響・音像定位をリアルタイムに変化させる音響システムを設計した。
+
+        音とプログラムの両面から、実際に操作して楽しめる音響システムの設計に関心を持っている。
+      </p>
+    </div>
+
+  </div>
+
+</section>
+        
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="contact-card">
+          <div>
+            <h2>連絡先</h2>
+            <p>
+              ご連絡はこちらよりお願いいたします。
+            </p>
+          </div>
+          <div class="contact-actions">
+           <a href="mailto:kondo102026@gmail.com" class="button primary">メール</a>
+<a href="https://github.com/kondosound" class="button secondary" target="_blank" rel="noopener noreferrer">GitHub</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2026 Portfolio Site 近藤愛莉</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
