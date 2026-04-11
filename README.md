@@ -13,7 +13,7 @@
 Leap Motion Controller → OSC → Max → 4ch出力
 
 ## ■ 実行方法
-※ Maxが必要です
+※ Maxが必要
 1. Maxを起動
 2. soturon2.maxpatを開く
 3. パッチを実行
