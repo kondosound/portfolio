@@ -792,3 +792,36 @@ body {
   margin-top: 8px;
   text-align: center;
 }
+
+@media (max-width: 768px) {
+
+  .gallery {
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .col {
+    width: 100%;
+  }
+
+  .gallery-item img {
+    width: 100%;
+    height: auto;
+  }
+
+}
+
+@media (max-width: 768px) {
+
+  .hero-video-wrap {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .hero-media {
+    width: 100%;
+    height: auto;
+  }
+
+}
